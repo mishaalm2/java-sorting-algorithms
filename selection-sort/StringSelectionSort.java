@@ -1,8 +1,6 @@
 public class StringSelectionSort implements SelectionSort {
-    String[] = array;
-}
 
-@Override
+    @Override
 public void selectionSort(String a[]) {
     int n = a.length;
     for (int i = 0; i < n - 1; i++) {
@@ -18,4 +16,5 @@ public void selectionSort(String a[]) {
         }
 
 
+}
 }
